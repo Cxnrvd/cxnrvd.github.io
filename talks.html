@@ -100,6 +100,19 @@
   </div>
 </section>
 
+<!-- ─── SECTION: LIVE TRAINING ─── -->
+<section style="padding-top: 0;">
+  <div class="container">
+    <div class="section-label">// hands-on delivery</div>
+    <h2 class="glitch">Live training &amp;<br />demonstrations<span class="accent">.</span></h2>
+    <p class="section-intro">
+      Beyond the slide deck — sessions built around a running lab, not a static deck. Travel and in-person delivery available for qualifying engagements, regional and community programmes included.
+    </p>
+
+    <div class="speaking-topics" id="liveTraining"></div>
+  </div>
+</section>
+
 <!-- ─── SECTION: SPEAKING TOPICS ─── -->
 <section style="padding-top: 0;">
   <div class="container">
@@ -222,6 +235,19 @@
   }).join('');
 
   observeCards('.talk-row');
+
+  /* ─── LIVE TRAINING ─── */
+  document.getElementById('liveTraining').innerHTML = DATA.liveTraining.map((item, i) => {
+    const num = String(i + 1).padStart(2, '0');
+    return `
+      <div class="topic">
+        <span class="topic-num">${num}</span>
+        <h3>${item.title}</h3>
+        <p>${item.blurb}</p>
+        ${item.link ? `<div class="talk-resources" style="margin-top: 1.25rem;"><a href="${item.link}" target="_blank" rel="noopener">${item.linkLabel}</a></div>` : ''}
+      </div>
+    `;
+  }).join('');
 
   /* ─── SPEAKING TOPICS ─── */
   document.getElementById('speakingTopics').innerHTML = DATA.speakingTopics.map((s, i) => {

@@ -109,8 +109,36 @@ const DATA = {
       audience: "Security practitioners",
       abstract: "A deep-dive session unpacking how cybercrime has been industrialised — the brutal business model that fuels the global ransomware epidemic, the affiliate economy, and the operational sequencing of a modern RaaS engagement.",
       slides: null,
-      video: null,
+      video: "https://www.youtube.com/live/kt12NcpX240?si=uLp3cqKdxP4_Cxo0",
       linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7384952893415612416/",
+      status: "delivered"
+    },
+    {
+      id: "financial-sector-uibfs",
+      title: "Cybersecurity & Data Governance in the Financial Sector",
+      event: "Uganda Institute of Banking & Financial Services — Data Governance Forum",
+      location: "Kampala, Uganda",
+      date: "2024-10",
+      type: "talk",
+      audience: "Financial sector practitioners",
+      abstract: "Facilitated session on cybersecurity in the financial sector — data governance and risk management, regulatory requirements, and mitigating data-related risk for banking and financial institutions.",
+      slides: null,
+      video: null,
+      linkedin: null,
+      status: "delivered"
+    },
+    {
+      id: "awareness-renu-makerere-ucu",
+      title: "Cybersecurity Awareness Sessions",
+      event: "RENU, Makerere University & Uganda Christian University",
+      location: "Kampala, Uganda",
+      date: "2024",
+      type: "training",
+      audience: "Students & research/education network staff",
+      abstract: "Cybersecurity awareness training delivered to Uganda's research and education community — covering phishing resilience, safe computing practice, and threat landscape fundamentals for students and staff.",
+      slides: null,
+      video: null,
+      linkedin: null,
       status: "delivered"
     },
     {
@@ -126,6 +154,29 @@ const DATA = {
       video: null,
       linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7318215337785618432/",
       status: "delivered"
+    }
+  ],
+
+  /* ─── LIVE TRAINING & DEMONSTRATIONS ───
+     Hands-on sessions built around a running lab rather than a static deck. */
+  liveTraining: [
+    {
+      title: "LabForge Cyber Range Sessions",
+      blurb: "Hands-on labs run on LabForge, the open-source visual cyber range platform I built. Currently developing a dedicated incident-response & forensics workshop on it.",
+      link: "https://github.com/Cxnrvd/LabForge",
+      linkLabel: "LabForge ↗"
+    },
+    {
+      title: "Ransomware & RaaS Investigation",
+      blurb: "How affiliate operations run, how an intrusion unfolds, and how to investigate and respond — walked through live.",
+      link: "https://www.youtube.com/live/kt12NcpX240?si=uLp3cqKdxP4_Cxo0",
+      linkLabel: "Watch the recording ↗"
+    },
+    {
+      title: "Wi-Fi Penetration Testing Masterclass",
+      blurb: "Run live on a Wi-Fi range built in LabForge — from recon to full network compromise.",
+      link: "https://youtu.be/8tlFJoq4dgs?si=eCtSWaCjMecDGHX6",
+      linkLabel: "Watch the recording ↗"
     }
   ],
 
@@ -179,7 +230,7 @@ const DATA = {
       id: "labforge",
       name: "LabForge",
       lang: "TypeScript",
-      description: "Diagram-driven virtual lab builder for cybersecurity professionals. Draw a network on a canvas, attach roles (Splunk, Wazuh, Kali, OpenPLC…), and generate a ready-to-run lab across VirtualBox and VMware environments. Bundles seven pre-configured templates — Active Directory, Log4Shell, DFIR, ICS/OT, and more — plus NVD integration for CVE-tagged nodes. AI integration planned.",
+      description: "Diagram-driven virtual lab builder for cybersecurity professionals. Draw a network on a canvas, attach roles (Splunk, Wazuh, Kali, OpenPLC…), and generate a ready-to-run lab across VirtualBox and VMware environments. Bundles seven pre-configured templates — Active Directory, Log4Shell, DFIR, ICS/OT, and more — plus NVD integration for CVE-tagged nodes. AI integration planned, alongside a dedicated hands-on incident-response & forensics workshop built on the platform.",
       stack: ["TypeScript", "Python", "Next.js", "FastAPI", "VirtualBox", "VMware"],
       url: "https://github.com/Cxnrvd/LabForge",
       status: "wip",
@@ -190,6 +241,7 @@ const DATA = {
   /* ─── CERTIFICATIONS & TRAINING ───
      Ordered newest → oldest. Set issuer to null if attendance-only / no formal issuer. */
   certifications: [
+    { name: "Advanced Training in Strategic Digital Trust & Cryptographic Infrastructure", issuer: "Ascertia" },
     { name: "eLearnSecurity Mobile Application Penetration Tester (eMAPT)",          issuer: "INE/eLearnSecurity" },
     { name: "Hack The Box Certified Penetration Testing Specialist (HTB CPTS)",      issuer: "Hack The Box" },
     { name: "Certified Active Directory Red Team Specialist (AD-RTS)",               issuer: "CyberWarFare Labs" },
@@ -219,6 +271,9 @@ const DATA = {
     { name: "API Security Fundamentals",                                             issuer: "APIsec University" },
     { name: "Introduction to Critical Infrastructure Protection (ICIP)",             issuer: "OPSWAT" },
     { name: "Cybersecurity Essentials",                                              issuer: "Cisco" },
-    { name: "CCNA: Introduction to Networks",                                        issuer: "Cisco" }
+    { name: "CCNA: Introduction to Networks",                                        issuer: "Cisco" },
+    { name: "Array Certified AVX Professional",                                      issuer: "Array Networks" },
+    { name: "Array Certified ASF Professional",                                      issuer: "Array Networks" },
+    { name: "Array Certified APV Professional",                                      issuer: "Array Networks" }
   ]
 };
