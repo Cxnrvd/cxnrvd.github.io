@@ -18,6 +18,12 @@ const DATA = {
         { label: "Dwell time", value: "88 days before encryption began" },
         { label: "Detection", value: "Zero alerts across the full intrusion" }
       ],
+      featuredHighlights: [
+        { label: "Persistence", value: "Service-mode AnyDesk + Qilin Run-key on the DC" },
+        { label: "Encryption spread", value: "12 of 14 hosts in under 5 hours" },
+        { label: "Backup exposure", value: "svc_backup encrypted within 75 seconds" },
+        { label: "Exfil tooling", value: "MEGAcmd and rclone staged pre-encryption" }
+      ],
       url: "https://cxnrvd.hashnode.dev/operation-black-wing-a-qilin-ransomware-affiliate-engagement-against-an-east-african-logistics-provider",
       img: "assets/blog-previews/operation-black-wing.jpg",
       type: "blog",
