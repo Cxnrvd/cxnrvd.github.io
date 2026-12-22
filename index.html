@@ -354,6 +354,7 @@
         <div class="subtitle">${p.subtitle}</div>
         <p class="excerpt">${p.excerpt}</p>
         ${size === 'large' && p.featuredHighlights ? `<div class="highlights">${p.featuredHighlights.map(h => `<div class="highlight-row"><span class="hl-key">${h.label}</span><span class="hl-val">${h.value}</span></div>`).join('')}</div>` : ''}
+        ${size === 'large' && p.pullQuote ? `<blockquote class="pull-quote">${p.pullQuote}</blockquote>` : ''}
         <div class="meta-row">
           <span class="date">${formatDate(p.date)}</span>
           <span class="card-read">Read <span>→</span></span>

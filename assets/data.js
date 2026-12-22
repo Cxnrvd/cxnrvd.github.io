@@ -22,8 +22,11 @@ const DATA = {
         { label: "Persistence", value: "Service-mode AnyDesk + Qilin Run-key on the DC" },
         { label: "Encryption spread", value: "12 of 14 hosts in under 5 hours" },
         { label: "Backup exposure", value: "svc_backup encrypted within 75 seconds" },
-        { label: "Exfil tooling", value: "MEGAcmd and rclone staged pre-encryption" }
+        { label: "Exfil tooling", value: "MEGAcmd and rclone staged pre-encryption" },
+        { label: "Credential reuse", value: "Cached domain admin creds found on 16 hosts" },
+        { label: "Lateral rollout", value: "PsExec waves — three hosts at a time" }
       ],
+      pullQuote: "Eighty-eight days. One alert. Post-impact.",
       url: "https://cxnrvd.hashnode.dev/operation-black-wing-a-qilin-ransomware-affiliate-engagement-against-an-east-african-logistics-provider",
       img: "assets/blog-previews/operation-black-wing.jpg",
       type: "blog",

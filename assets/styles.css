@@ -1064,6 +1064,17 @@ h2 .accent { color: var(--amber); }
   text-align: right;
 }
 
+.featured-card .pull-quote {
+  margin: 0 0 1.25rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--amber);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15px;
+  font-style: italic;
+  color: var(--text);
+  line-height: 1.5;
+}
+
 .featured-card .meta-row {
   display: flex;
   justify-content: space-between;
