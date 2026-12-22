@@ -33,7 +33,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body data-page="about">
@@ -115,27 +115,21 @@
         </p>
 
         <div class="about-links">
-          <a class="btn btn-ghost" href="https://cxnrvd.hashnode.dev" target="_blank" rel="noopener">[ Hashnode ↗ ]</a>
-          <a class="btn btn-ghost" href="https://github.com/Cxnrvd" target="_blank" rel="noopener">[ GitHub ↗ ]</a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/mabira-conrad-william-aa75781b3/" target="_blank" rel="noopener">[ LinkedIn ↗ ]</a>
-          <a class="btn btn-ghost" href="https://www.cert.ug" target="_blank" rel="noopener">[ CERT.UG/CC ↗ ]</a>
+          <a class="btn btn-ghost" href="https://cxnrvd.hashnode.dev" target="_blank" rel="noopener">Hashnode ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/Cxnrvd" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/mabira-conrad-william-aa75781b3/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn-ghost" href="https://www.cert.ug" target="_blank" rel="noopener">CERT.UG/CC ↗</a>
         </div>
       </div>
 
-      <pre class="nmap-card" aria-label="Profile card formatted as Nmap scan output"><span class="dim">Starting Nmap scan on:</span> <span class="val">cxsnrd.sec</span>
-<span class="sep">─────────────────────────────────────</span>
-<span class="lbl">Host  </span> : <span class="val">Mabira Conrad William</span>
-<span class="lbl">Handle</span> : <span class="val">@cxsnrd</span>
-<span class="lbl">Role  </span> : <span class="val">Security Analyst // CERT.UG/CC</span>
-<span class="lbl">Loc   </span> : <span class="val">Kampala, Uganda</span>
-<span class="lbl">Status</span> : <span class="val">ACTIVE</span>
-<span class="sep">─────────────────────────────────────</span>
-<span class="header">PORT     STATE   SERVICE</span>
-<span class="val">443/tcp </span> <span class="dim">open   </span> <span class="lbl">threat-intel</span>
-<span class="val">8080/tcp</span> <span class="dim">open   </span> <span class="lbl">red-team-ops</span>
-<span class="val">22/tcp  </span> <span class="dim">open   </span> <span class="lbl">dfir-response</span>
-<span class="sep">─────────────────────────────────────</span>
-<span class="dim">Nmap done. No vulnerabilities found... yet.</span></pre>
+      <div class="field-card" aria-label="Field summary">
+        <div class="field-card-head"><span class="field-card-dot"></span>Field summary</div>
+        <div class="field-stats" id="fieldStats"></div>
+        <div class="field-card-foot">
+          <span class="k">Status</span>
+          <span class="v">Active — CERT.UG/CC, Kampala</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -244,6 +238,9 @@
       The full set — industry certifications, structured training, and notable facilitation engagements. Ordered most recent first.
     </p>
 
+    <div class="proof-wall" id="proofWall"></div>
+
+    <div class="proof-label">// full list, text only</div>
     <div class="certs-grid" id="certsGrid"></div>
   </div>
 </section>
@@ -258,8 +255,8 @@
       Open to research collaboration, advisory engagements, government &amp; enterprise training, and conference speaking.
     </p>
     <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">[ Get in touch ]</a>
-      <a href="research.html" class="btn btn-ghost">[ Browse research → ]</a>
+      <a href="contact.html" class="btn btn-primary">Get in touch</a>
+      <a href="research.html" class="btn btn-ghost">Browse research →</a>
     </div>
   </div>
 </section>
@@ -314,6 +311,32 @@
 <script src="assets/main.js"></script>
 <script type="module" src="assets/three-scenes.js"></script>
 <script>
+  /* ─── FIELD SUMMARY RENDER ─── */
+  const fieldStatsEl = document.getElementById('fieldStats');
+  if (fieldStatsEl && DATA.stats) {
+    fieldStatsEl.innerHTML = DATA.stats.map(s => `
+      <div>
+        <div class="field-stat-value">${s.value}</div>
+        <div class="field-stat-label">${s.label}</div>
+      </div>
+    `).join('');
+  }
+
+  /* ─── PROOF-OF-WORK GALLERY (certificate images) ─── */
+  const proofEl = document.getElementById('proofWall');
+  if (proofEl && DATA.certifications) {
+    const withImg = DATA.certifications.filter(c => c.img);
+    proofEl.innerHTML = withImg.map(c => `
+      <div class="proof-item">
+        <img src="${c.img}" alt="${c.name} certificate" />
+        <div class="proof-caption">
+          <span class="name">${c.name}</span>
+          <span class="issuer">${c.issuer || ''}</span>
+        </div>
+      </div>
+    `).join('');
+  }
+
   /* ─── CERTIFICATIONS RENDER ─── */
   const certsEl = document.getElementById('certsGrid');
   if (certsEl && DATA.certifications) {

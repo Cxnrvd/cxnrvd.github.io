@@ -42,7 +42,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body data-page="home">
@@ -100,8 +100,8 @@
         Based in <span class="hl">Kampala, Uganda</span>.
       </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="research.html">[ Read Research ]</a>
-        <a class="btn btn-ghost" href="https://github.com/Cxnrvd" target="_blank" rel="noopener">[ View GitHub ↗ ]</a>
+        <a class="btn btn-primary" href="research.html">Read Research</a>
+        <a class="btn btn-ghost" href="https://github.com/Cxnrvd" target="_blank" rel="noopener">View GitHub ↗</a>
       </div>
 
       <div class="hero-meta">
@@ -170,7 +170,7 @@
     <div class="featured-grid" id="featuredGrid"></div>
 
     <div style="margin-top: 3rem; display: flex; justify-content: flex-start;">
-      <a href="research.html" class="btn btn-ghost">[ Browse all research → ]</a>
+      <a href="research.html" class="btn btn-ghost">Browse all research →</a>
     </div>
   </div>
 </section>
@@ -187,7 +187,7 @@
     <div class="tools-grid" id="homeToolsGrid"></div>
 
     <div style="margin-top: 3rem; display: flex; justify-content: flex-start;">
-      <a href="tools.html" class="btn btn-ghost">[ Browse all tools → ]</a>
+      <a href="tools.html" class="btn btn-ghost">Browse all tools →</a>
     </div>
   </div>
 </section>
@@ -235,7 +235,7 @@
     <div class="certs-preview" id="certsPreview"></div>
 
     <div class="certs-preview-foot">
-      <a href="about.html#certifications" class="btn btn-ghost">[ View all → ]</a>
+      <a href="about.html#certifications" class="btn btn-ghost">View all →</a>
     </div>
   </div>
 </section>
@@ -250,8 +250,8 @@
       Open to research collaboration, advisory engagements, government &amp; enterprise training, and conference speaking. Most things start with a short email.
     </p>
     <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">[ Get in touch ]</a>
-      <a href="https://cxnrvd.hashnode.dev" target="_blank" rel="noopener" class="btn btn-ghost">[ Read the blog ↗ ]</a>
+      <a href="contact.html" class="btn btn-primary">Get in touch</a>
+      <a href="https://cxnrvd.hashnode.dev" target="_blank" rel="noopener" class="btn btn-ghost">Read the blog ↗</a>
     </div>
   </div>
 </section>
@@ -347,6 +347,7 @@
     const linkAttrs = external ? `target="_blank" rel="noopener"` : '';
     return `
       <a href="${p.url}" ${linkAttrs} class="featured-card ${size}">
+        ${p.img ? `<div class="featured-preview"><img src="${p.img}" alt="${p.title} cover" /></div>` : ''}
         <div class="tags">${tagsHtml}</div>
         <h3>${p.title}</h3>
         <div class="subtitle">${p.subtitle}</div>
@@ -382,6 +383,7 @@
       const hrefAttr = t.url ? `href="${t.url}" ${linkAttrs}` : '';
       return `
         <${tag} ${hrefAttr} class="tool-card">
+          ${t.preview ? `<div class="tool-preview"><img src="${t.preview}" alt="${t.name} screenshot" /></div>` : ''}
           <div class="tool-top">
             <span class="lang-badge">${t.lang}</span>
             <span class="tool-status tool-status-${t.status}">${STATUS_LABEL[t.status] || t.status}</span>
@@ -413,6 +415,7 @@
     }
     const tagsHtml = latest.tags.slice(0, 3).map(t => `<span class="tag">${t}</span>`).join('');
     heroPostEl.innerHTML = `
+      ${latest.img ? `<div class="preview"><img src="${latest.img}" alt="${latest.title} cover" /></div>` : ''}
       <span class="latest-label">Latest writeup</span>
       <div class="tags">${tagsHtml}</div>
       <h3>${latest.title}</h3>

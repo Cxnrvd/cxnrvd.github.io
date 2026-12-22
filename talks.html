@@ -33,7 +33,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body data-page="talks">
@@ -136,8 +136,8 @@
       Open to conference talks, workshop delivery, and structured training engagements for government, enterprise, and academic audiences.
     </p>
     <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">[ Get in touch ]</a>
-      <a href="research.html" class="btn btn-ghost">[ Browse research → ]</a>
+      <a href="contact.html" class="btn btn-primary">Get in touch</a>
+      <a href="research.html" class="btn btn-ghost">Browse research →</a>
     </div>
   </div>
 </section>
@@ -193,6 +193,7 @@
 <script type="module" src="assets/three-scenes.js"></script>
 <script>
   function formatTalkDate(iso) {
+    if (!/^\d{4}-\d{2}$/.test(iso)) return 'RECURRING';
     try {
       const [y, m] = iso.split('-');
       const d = new Date(parseInt(y, 10), parseInt(m, 10) - 1, 1);
@@ -220,6 +221,7 @@
       <article class="talk-row"${rowAttr}>
         <div class="talk-date">${formatTalkDate(t.date)}</div>
         <div class="talk-body">
+          ${t.img ? `<div class="talk-thumb"><img src="${t.img}" alt="${t.title} preview" /></div>` : ''}
           <h3>${t.title}</h3>
           <div class="talk-event">${t.event}</div>
           <div class="talk-where">${t.location}${t.audience ? ' · ' + t.audience : ''}</div>
@@ -241,6 +243,7 @@
     const num = String(i + 1).padStart(2, '0');
     return `
       <div class="topic">
+        ${item.img ? `<div class="topic-preview"><img src="${item.img}" alt="${item.title} preview" /></div>` : ''}
         <span class="topic-num">${num}</span>
         <h3>${item.title}</h3>
         <p>${item.blurb}</p>

@@ -33,7 +33,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body data-page="research">
@@ -100,7 +100,7 @@
     <div class="card-grid" id="cardGrid"></div>
 
     <div class="load-more-row" id="loadMoreRow" style="display:none;">
-      <button class="btn btn-ghost" id="loadMoreBtn">[ Load More ]</button>
+      <button class="btn btn-ghost" id="loadMoreBtn">Load More</button>
     </div>
   </div>
 </section>
@@ -115,8 +115,8 @@
       Open to joint research — ransomware tradecraft and recovery, malware analysis and sample dissection, adversary infrastructure detection (C2, fast-flux, ORBs), AiTM phishing, threat intelligence for the East African landscape, and Active Directory attack paths. Cross-discipline work especially welcome.
     </p>
     <div class="cta-row">
-      <a href="contact.html" class="btn btn-primary">[ Get in touch ]</a>
-      <a href="https://github.com/Cxnrvd" target="_blank" rel="noopener" class="btn btn-ghost">[ View GitHub ↗ ]</a>
+      <a href="contact.html" class="btn btn-primary">Get in touch</a>
+      <a href="https://github.com/Cxnrvd" target="_blank" rel="noopener" class="btn btn-ghost">View GitHub ↗</a>
     </div>
   </div>
 </section>
@@ -212,6 +212,7 @@
       const linkAttrs = external ? `target="_blank" rel="noopener"` : '';
       return `
         <a href="${p.url}" ${linkAttrs} class="card" data-type="${p.type}">
+          ${p.img ? `<div class="card-preview"><img src="${p.img}" alt="${p.title} cover" /></div>` : ''}
           <div class="card-top">
             <div class="tags">${tagsHtml}</div>
             ${platHtml}

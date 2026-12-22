@@ -14,6 +14,7 @@ const DATA = {
       tags: ["Ransomware", "Qilin", "DFIR", "East Africa"],
       excerpt: "An incident retrospective from a Qilin ransomware affiliate engagement against an East African logistics provider — initial access path, lateral movement, the deployment chain, and the operational response that constrained impact.",
       url: "https://cxnrvd.hashnode.dev/operation-black-wing-a-qilin-ransomware-affiliate-engagement-against-an-east-african-logistics-provider",
+      img: "assets/blog-previews/operation-black-wing.jpg",
       type: "blog",
       platform: null,
       featured: true
@@ -26,6 +27,7 @@ const DATA = {
       tags: ["Ransomware", "Mallox", "MS-SQL", "Malware Analysis"],
       excerpt: "Technical breakdown of a Mallox ransomware deployment that pivoted from MS-SQL exploitation into cryptomining persistence before encryption — TTP mapping, IOCs, and detection seams that catch the chain early.",
       url: "https://cxnrvd.hashnode.dev/technical-blog-dissecting-mallox-ransomware-deployment-via-ms-sql-exploitation-and-cryptomining",
+      img: "assets/blog-previews/mallox-mssql.jpg",
       type: "blog",
       platform: null,
       featured: true
@@ -38,6 +40,7 @@ const DATA = {
       tags: ["Web Shell", "ALFA TEAM", "Malware Analysis", "Forensics"],
       excerpt: "Reverse-engineering the ALFA Shell v4.1 ZIP — a file-by-file walkthrough of ALFA TEAM's web exploitation kit, the functions it ships with, and the artefacts to hunt for on compromised hosts.",
       url: "https://medium.com/@cxnrvd327/decoding-alfa-teams-web-exploits-investigating-the-alfa-shell-v4-1-updated-zip-b6f011c8fb57",
+      img: "assets/blog-previews/alfa-shell.jpg",
       type: "blog",
       platform: null,
       featured: true
@@ -110,6 +113,7 @@ const DATA = {
       abstract: "A deep-dive session unpacking how cybercrime has been industrialised — the brutal business model that fuels the global ransomware epidemic, the affiliate economy, and the operational sequencing of a modern RaaS engagement.",
       slides: null,
       video: "https://www.youtube.com/live/kt12NcpX240?si=uLp3cqKdxP4_Cxo0",
+      img: "assets/talk-previews/ransomware-raas.jpg",
       linkedin: "https://www.linkedin.com/feed/update/urn:li:activity:7384952893415612416/",
       status: "delivered"
     },
@@ -170,12 +174,14 @@ const DATA = {
       title: "Ransomware & RaaS Investigation",
       blurb: "How affiliate operations run, how an intrusion unfolds, and how to investigate and respond — walked through live.",
       link: "https://www.youtube.com/live/kt12NcpX240?si=uLp3cqKdxP4_Cxo0",
+      img: "assets/talk-previews/ransomware-raas.jpg",
       linkLabel: "Watch the recording ↗"
     },
     {
       title: "Wi-Fi Penetration Testing Masterclass",
       blurb: "Run live on a Wi-Fi range built in LabForge — from recon to full network compromise.",
       link: "https://youtu.be/8tlFJoq4dgs?si=eCtSWaCjMecDGHX6",
+      img: "assets/talk-previews/wifi-masterclass.jpg",
       linkLabel: "Watch the recording ↗"
     }
   ],
@@ -217,42 +223,44 @@ const DATA = {
      category: "offensive" | "dfir" | "threat-intel" | "automation" */
   tools: [
     {
-      id: "adcs-attack-range",
-      name: "ADCS-Attack-Range",
-      lang: "PowerShell",
-      description: "A purpose-built Active Directory Certificate Services attack range for safely practicing ESC1–ESC8 exploitation paths. Automated lab build with vulnerable certificate templates, ready for red and blue team exercises.",
-      stack: ["ADCS", "Active Directory", "Lab"],
-      url: "https://github.com/Cxnrvd/ADCS-Attack-Range",
-      status: "active",
-      category: "offensive"
-    },
-    {
       id: "labforge",
       name: "LabForge",
       lang: "TypeScript",
       description: "Diagram-driven virtual lab builder for cybersecurity professionals. Draw a network on a canvas, attach roles (Splunk, Wazuh, Kali, OpenPLC…), and generate a ready-to-run lab across VirtualBox and VMware environments. Bundles seven pre-configured templates — Active Directory, Log4Shell, DFIR, ICS/OT, and more — plus NVD integration for CVE-tagged nodes. AI integration planned, alongside a dedicated hands-on incident-response & forensics workshop built on the platform.",
       stack: ["TypeScript", "Python", "Next.js", "FastAPI", "VirtualBox", "VMware"],
       url: "https://github.com/Cxnrvd/LabForge",
+      preview: "assets/tools-preview/labforge-monitor.jpg",
       status: "wip",
       category: "automation"
+    },
+    {
+      id: "adcs-attack-range",
+      name: "ADCS-Attack-Range",
+      lang: "PowerShell",
+      description: "A purpose-built Active Directory Certificate Services attack range for safely practicing ESC1–ESC8 exploitation paths. Automated lab build with vulnerable certificate templates, ready for red and blue team exercises.",
+      stack: ["ADCS", "Active Directory", "Lab"],
+      url: "https://github.com/Cxnrvd/ADCS-Attack-Range",
+      preview: "assets/tools-preview/adcs-banner.jpg",
+      status: "active",
+      category: "offensive"
     }
   ],
 
   /* ─── CERTIFICATIONS & TRAINING ───
      Ordered newest → oldest. Set issuer to null if attendance-only / no formal issuer. */
   certifications: [
-    { name: "Advanced Training in Strategic Digital Trust & Cryptographic Infrastructure", issuer: "Ascertia" },
-    { name: "eLearnSecurity Mobile Application Penetration Tester (eMAPT)",          issuer: "INE/eLearnSecurity" },
-    { name: "Hack The Box Certified Penetration Testing Specialist (HTB CPTS)",      issuer: "Hack The Box" },
-    { name: "Certified Active Directory Red Team Specialist (AD-RTS)",               issuer: "CyberWarFare Labs" },
-    { name: "Arbor Sightline / TMS — DDoS Detection & Mitigation (User · Admin · Sys Admin)", issuer: "NETSCOUT" },
-    { name: "Oxygen Forensic Boot Camp Certification (OFBC)",                        issuer: "Oxygen Forensics" },
-    { name: "Certified Process Injection Analyst",                                   issuer: "CyberWarFare Labs" },
-    { name: "Certified Red Team Infra Developer (CRT-ID)",                           issuer: "CyberWarFare Labs" },
-    { name: "Certified Red Team Analyst (CRTA)",                                     issuer: "CyberWarFare Labs" },
-    { name: "Multi-Cloud Red Team Analyst (MCRTA)",                                  issuer: "CyberWarFare Labs" },
-    { name: "Facilitator — Cyber Crime in the Financial Sector",                     issuer: "Uganda Institute of Banking & Financial Services" },
-    { name: "CompTIA Security+ CE",                                                  issuer: "CompTIA" },
+    { name: "Advanced Training in Strategic Digital Trust & Cryptographic Infrastructure", issuer: "Ascertia", img: "assets/certs/ascertia.jpg" },
+    { name: "eLearnSecurity Mobile Application Penetration Tester (eMAPT)",          issuer: "INE/eLearnSecurity", img: "assets/certs/emapt.jpg" },
+    { name: "Hack The Box Certified Penetration Testing Specialist (HTB CPTS)",      issuer: "Hack The Box", img: "assets/certs/htb-cpts.jpg" },
+    { name: "Certified Active Directory Red Team Specialist (AD-RTS)",               issuer: "CyberWarFare Labs", img: "assets/certs/ad-rts.jpg" },
+    { name: "Arbor Sightline / TMS — DDoS Detection & Mitigation (User · Admin · Sys Admin)", issuer: "NETSCOUT", img: "assets/certs/arbor-sightline.jpg" },
+    { name: "Oxygen Forensic Boot Camp Certification (OFBC)",                        issuer: "Oxygen Forensics", img: "assets/certs/oxygen-forensics.jpg" },
+    { name: "Certified Process Injection Analyst",                                   issuer: "CyberWarFare Labs", img: "assets/certs/cpia.jpg" },
+    { name: "Certified Red Team Infra Developer (CRT-ID)",                           issuer: "CyberWarFare Labs", img: "assets/certs/crt-id.jpg" },
+    { name: "Certified Red Team Analyst (CRTA)",                                     issuer: "CyberWarFare Labs", img: "assets/certs/crta.jpg" },
+    { name: "Multi-Cloud Red Team Analyst (MCRTA)",                                  issuer: "CyberWarFare Labs", img: "assets/certs/mcrta.jpg" },
+    { name: "Facilitator — Cyber Crime in the Financial Sector",                     issuer: "Uganda Institute of Banking & Financial Services", img: "assets/certs/uibfs-data-governance.jpg" },
+    { name: "CompTIA Security+ CE",                                                  issuer: "CompTIA", img: "assets/certs/comptia-security-plus.jpg" },
     { name: "Microsoft Azure Fundamentals: Cloud Concepts",                          issuer: "Microsoft" },
     { name: "IGNITE Program — Cybersecurity Course",                                 issuer: "Scratch and Script Limited" },
     { name: "META Back End Developer",                                               issuer: "Meta" },

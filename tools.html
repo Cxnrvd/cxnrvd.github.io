@@ -33,7 +33,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body data-page="tools">
@@ -104,8 +104,8 @@
       Open to collaboration on offensive tooling, DFIR helpers, and threat-intel automation. Pull requests, ideas, and write-up partnerships welcome.
     </p>
     <div class="cta-row">
-      <a href="https://github.com/Cxnrvd" target="_blank" rel="noopener" class="btn btn-primary">[ View GitHub ↗ ]</a>
-      <a href="contact.html" class="btn btn-ghost">[ Get in touch ]</a>
+      <a href="https://github.com/Cxnrvd" target="_blank" rel="noopener" class="btn btn-primary">View GitHub ↗</a>
+      <a href="contact.html" class="btn btn-ghost">Get in touch</a>
     </div>
   </div>
 </section>
@@ -161,10 +161,10 @@
 <script type="module" src="assets/three-scenes.js"></script>
 <script>
   const CATEGORY_LABELS = {
+    automation:    'Automation & Research',
     offensive:     'Offensive',
     dfir:          'DFIR',
-    'threat-intel':'Threat Intel',
-    automation:    'Automation & Research'
+    'threat-intel':'Threat Intel'
   };
 
   /* Group tools by category, preserving CATEGORY_LABELS order. */
@@ -206,6 +206,7 @@
     const hrefAttr = t.url ? `href="${t.url}" ${linkAttrs}` : '';
     return `
       <${tag} ${hrefAttr} class="tool-card">
+        ${t.preview ? `<div class="tool-preview"><img src="${t.preview}" alt="${t.name} screenshot" /></div>` : ''}
         <div class="tool-top">
           <span class="lang-badge">${t.lang}</span>
           <span class="tool-status tool-status-${t.status}">${statusLabel}</span>
