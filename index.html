@@ -102,6 +102,7 @@
       <div class="cta-row">
         <a class="btn btn-primary" href="research.html">Read Research</a>
         <a class="btn btn-ghost" href="https://github.com/Cxnrvd" target="_blank" rel="noopener">View GitHub ↗</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/mabira-conrad-william-aa75781b3/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
       </div>
 
       <div class="hero-meta">
@@ -421,6 +422,7 @@
       <h3>${latest.title}</h3>
       <div class="subtitle">${latest.subtitle}</div>
       <p class="excerpt">${latest.excerpt}</p>
+      ${latest.highlights ? `<div class="highlights">${latest.highlights.map(h => `<div class="highlight-row"><span class="hl-key">${h.label}</span><span class="hl-val">${h.value}</span></div>`).join('')}</div>` : ''}
       <div class="meta-row">
         <span class="date">${formatDate(latest.date)}</span>
         <span class="read">Read <span>→</span></span>

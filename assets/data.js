@@ -13,6 +13,11 @@ const DATA = {
       date: "2026-04-28",
       tags: ["Ransomware", "Qilin", "DFIR", "East Africa"],
       excerpt: "An incident retrospective from a Qilin ransomware affiliate engagement against an East African logistics provider — initial access path, lateral movement, the deployment chain, and the operational response that constrained impact.",
+      highlights: [
+        { label: "Initial access", value: "CVE-2025-53770 SharePoint ToolShell RCE" },
+        { label: "Dwell time", value: "88 days before encryption began" },
+        { label: "Detection", value: "Zero alerts across the full intrusion" }
+      ],
       url: "https://cxnrvd.hashnode.dev/operation-black-wing-a-qilin-ransomware-affiliate-engagement-against-an-east-african-logistics-provider",
       img: "assets/blog-previews/operation-black-wing.jpg",
       type: "blog",
