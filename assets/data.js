@@ -12,7 +12,7 @@ const DATA = {
       subtitle: "A Qilin Ransomware Affiliate Engagement Against an East African Logistics Provider",
       date: "2026-04-28",
       tags: ["Ransomware", "Qilin", "DFIR", "East Africa"],
-      excerpt: "An incident retrospective from a Qilin ransomware affiliate engagement against an East African logistics provider — initial access path, lateral movement, the deployment chain, and the operational response that constrained impact.",
+      excerpt: "An incident retrospective from a Qilin ransomware affiliate engagement against an East African logistics provider — initial access path, lateral movement, the deployment chain, and the operational response that constrained impact. Reconstructed from an eleven-week dwell-time intrusion using Cyber Triage collection across fifteen hosts, the writeup walks through the full kill chain in detail: the SharePoint exploitation path, the Run-key persistence on the domain controller, and the detection gaps that let the operator move for months without tripping a single alert.",
       highlights: [
         { label: "Initial access", value: "CVE-2025-53770 SharePoint ToolShell RCE" },
         { label: "Dwell time", value: "88 days before encryption began" },
