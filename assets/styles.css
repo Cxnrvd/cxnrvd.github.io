@@ -1036,6 +1036,34 @@ h2 .accent { color: var(--amber); }
   -webkit-line-clamp: 2;
 }
 
+.featured-card .highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 1.1rem 0 0.25rem;
+  margin-bottom: 1.25rem;
+  border-top: 1px dashed var(--border);
+}
+
+.featured-card .highlight-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+}
+
+.featured-card .highlight-row .hl-key {
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.featured-card .highlight-row .hl-val {
+  color: var(--text);
+  font-weight: 500;
+  text-align: right;
+}
+
 .featured-card .meta-row {
   display: flex;
   justify-content: space-between;

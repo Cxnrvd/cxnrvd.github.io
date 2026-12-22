@@ -353,6 +353,7 @@
         <h3>${p.title}</h3>
         <div class="subtitle">${p.subtitle}</div>
         <p class="excerpt">${p.excerpt}</p>
+        ${size === 'large' && p.highlights ? `<div class="highlights">${p.highlights.map(h => `<div class="highlight-row"><span class="hl-key">${h.label}</span><span class="hl-val">${h.value}</span></div>`).join('')}</div>` : ''}
         <div class="meta-row">
           <span class="date">${formatDate(p.date)}</span>
           <span class="card-read">Read <span>→</span></span>
